@@ -1,31 +1,32 @@
 {
-  "last_run_date": "2026-11-27",
-  "last_run_timestamp": "2026-11-27 00:40:29 IST",
+  "last_run_date": "2026-12-01",
+  "last_run_timestamp": "2026-12-01 04:15:09 IST",
   "trigger": "Manual_Force_Run",
-  "executed_count": 0,
-  "skipped_duplicate_count": 21,
-  "executed_tickers": [],
+  "executed_count": 1,
+  "skipped_duplicate_count": 20,
+  "executed_tickers": [
+    "HINDUNILVR"
+  ],
   "skipped_tickers": [
-    "GOLDBEES",
-    "SIEMENS",
     "ULTRACEMCO",
+    "SIEMENS",
     "ABB",
     "ITC",
-    "HINDALCO",
     "ADANIPORTS",
+    "HINDALCO",
     "SUNPHARMA",
-    "HINDUNILVR",
     "BPCL",
-    "GRASIM",
     "IOC",
+    "GRASIM",
     "CONCOR",
     "CPSEETF",
     "COALINDIA",
     "ONGC",
     "TATASTEEL",
     "RELIANCE",
-    "HCLTECH",
     "POWERGRID",
-    "JSWSTEEL"
+    "HCLTECH",
+    "JSWSTEEL",
+    "LT"
   ]
 }
