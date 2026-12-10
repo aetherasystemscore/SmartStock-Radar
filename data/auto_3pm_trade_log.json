@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-09",
-  "last_run_timestamp": "2026-12-09 02:58:55 IST",
+  "last_run_date": "2026-12-10",
+  "last_run_timestamp": "2026-12-10 05:44:39 IST",
   "trigger": "Manual_Force_Run",
   "executed_count": 0,
   "skipped_duplicate_count": 20,
@@ -11,9 +11,9 @@
     "SIEMENS",
     "ITC",
     "ABB",
-    "BPCL",
-    "HINDALCO",
     "ADANIPORTS",
+    "HINDALCO",
+    "BPCL",
     "SUNPHARMA",
     "GRASIM",
     "IOC",
@@ -23,8 +23,8 @@
     "CPSEETF",
     "COALINDIA",
     "ONGC",
-    "TATASTEEL",
     "RELIANCE",
+    "TATASTEEL",
     "JSWSTEEL"
   ]
 }
