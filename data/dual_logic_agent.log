@@ -103,3 +103,5 @@
 2026-12-10 00:14:38,872 [INFO] DualLogicEngine_v5.0: Loaded locked production engine state from dual_logic_findings.json.
 2026-12-11 02:46:40,255 [INFO] DataPipeline20Y: Loaded existing v5.0 20Y dataset from /home/runner/work/SmartStock-Radar/SmartStock-Radar/data/dual_logic_20y_dataset.csv (810 records).
 2026-12-11 02:46:40,484 [INFO] DualLogicEngine_v5.0: Loaded locked production engine state from dual_logic_findings.json.
+2026-12-12 02:39:28,223 [INFO] DataPipeline20Y: Loaded existing v5.0 20Y dataset from /home/runner/work/SmartStock-Radar/SmartStock-Radar/data/dual_logic_20y_dataset.csv (810 records).
+2026-12-12 02:39:28,457 [INFO] DualLogicEngine_v5.0: Loaded locked production engine state from dual_logic_findings.json.
