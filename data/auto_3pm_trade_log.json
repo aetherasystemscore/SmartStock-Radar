@@ -1,10 +1,12 @@
 {
-  "last_run_date": "2026-12-17",
-  "last_run_timestamp": "2026-12-17 21:25:23 IST",
+  "last_run_date": "2026-12-18",
+  "last_run_timestamp": "2026-12-18 21:22:45 IST",
   "trigger": "Manual_Force_Run",
-  "executed_count": 0,
-  "skipped_duplicate_count": 20,
-  "executed_tickers": [],
+  "executed_count": 1,
+  "skipped_duplicate_count": 19,
+  "executed_tickers": [
+    "SUNPHARMA"
+  ],
   "skipped_tickers": [
     "GOLDBEES",
     "ULTRACEMCO",
@@ -14,10 +16,9 @@
     "ABB",
     "HINDALCO",
     "BPCL",
-    "IOC",
     "HINDUNILVR",
+    "IOC",
     "GRASIM",
-    "SUNPHARMA",
     "CONCOR",
     "CPSEETF",
     "COALINDIA",
