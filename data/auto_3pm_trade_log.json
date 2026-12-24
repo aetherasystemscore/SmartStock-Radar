@@ -1,10 +1,12 @@
 {
-  "last_run_date": "2026-12-23",
-  "last_run_timestamp": "2026-12-23 22:16:33 IST",
+  "last_run_date": "2026-12-24",
+  "last_run_timestamp": "2026-12-24 22:09:57 IST",
   "trigger": "Manual_Force_Run",
-  "executed_count": 0,
+  "executed_count": 1,
   "skipped_duplicate_count": 19,
-  "executed_tickers": [],
+  "executed_tickers": [
+    "TATAPOWER"
+  ],
   "skipped_tickers": [
     "GOLDBEES",
     "ULTRACEMCO",
@@ -13,17 +15,17 @@
     "ABB",
     "HINDALCO",
     "BPCL",
-    "GRASIM",
     "HINDUNILVR",
-    "IOC",
+    "GRASIM",
     "SUNPHARMA",
+    "IOC",
     "CONCOR",
     "CPSEETF",
     "COALINDIA",
     "ONGC",
     "TATASTEEL",
+    "HCLTECH",
     "POWERGRID",
-    "JSWSTEEL",
-    "HCLTECH"
+    "JSWSTEEL"
   ]
 }
