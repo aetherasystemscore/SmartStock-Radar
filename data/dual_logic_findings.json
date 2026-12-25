@@ -169,7 +169,7 @@
     },
     "timestamp": "2026-10-24 13:42:40 IST"
   },
-  "last_updated_ist": "2026-12-24 22:09:59 IST",
+  "last_updated_ist": "2026-12-25 22:13:13 IST",
   "cadence": "Daily 3:00 PM Scheduled (Runs Mon-Fri via GitHub Actions even when app is closed)",
   "top_candidates_count": 36,
   "high_conviction_count": 11,
@@ -767,20 +767,10 @@
   ],
   "auto_3pm_last_run": {
     "status": "SUCCESS",
-    "message": "3:00 PM Auto-Trade executed 1 new stocks (\u20b950K each), ignored 19 duplicates.",
-    "executed_count": 1,
-    "skipped_duplicate_count": 19,
-    "executed_trades": [
-      {
-        "ticker": "TATAPOWER",
-        "name": "Tata Power",
-        "cmp": 316.9,
-        "qty": 194,
-        "tranche_val": 61478.6,
-        "score": 0.611,
-        "message": "\ud83c\udf38 \u0950 \u0936\u0941\u092d \u0932\u093e\u092d\u093e\u092f \u0928\u092e\u0903 (Om Shubha Labh\u0101ya Namah) \u2014 Invested \u20b950,000 in new long-term pick: TATAPOWER (194 units @ \u20b9316.90 = \u20b961,478.60)! May your trades be profitable."
-      }
-    ],
+    "message": "3:00 PM Auto-Trade executed 0 new stocks (\u20b950K each), ignored 20 duplicates.",
+    "executed_count": 0,
+    "skipped_duplicate_count": 20,
+    "executed_trades": [],
     "skipped_duplicates": [
       "GOLDBEES",
       "ULTRACEMCO",
@@ -800,18 +790,17 @@
       "TATASTEEL",
       "HCLTECH",
       "POWERGRID",
-      "JSWSTEEL"
+      "JSWSTEEL",
+      "TATAPOWER"
     ],
-    "timestamp": "2026-12-24 22:09:57 IST",
+    "timestamp": "2026-12-25 22:13:13 IST",
     "log": {
-      "last_run_date": "2026-12-24",
-      "last_run_timestamp": "2026-12-24 22:09:57 IST",
+      "last_run_date": "2026-12-25",
+      "last_run_timestamp": "2026-12-25 22:13:13 IST",
       "trigger": "Manual_Force_Run",
-      "executed_count": 1,
-      "skipped_duplicate_count": 19,
-      "executed_tickers": [
-        "TATAPOWER"
-      ],
+      "executed_count": 0,
+      "skipped_duplicate_count": 20,
+      "executed_tickers": [],
       "skipped_tickers": [
         "GOLDBEES",
         "ULTRACEMCO",
@@ -831,7 +820,8 @@
         "TATASTEEL",
         "HCLTECH",
         "POWERGRID",
-        "JSWSTEEL"
+        "JSWSTEEL",
+        "TATAPOWER"
       ]
     }
   },
