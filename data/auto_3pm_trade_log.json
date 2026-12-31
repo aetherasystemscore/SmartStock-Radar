@@ -1,10 +1,12 @@
 {
   "last_run_date": "2026-12-31",
-  "last_run_timestamp": "2026-12-31 01:22:13 IST",
+  "last_run_timestamp": "2026-12-31 22:54:34 IST",
   "trigger": "Manual_Force_Run",
-  "executed_count": 0,
-  "skipped_duplicate_count": 21,
-  "executed_tickers": [],
+  "executed_count": 1,
+  "skipped_duplicate_count": 20,
+  "executed_tickers": [
+    "RELIANCE"
+  ],
   "skipped_tickers": [
     "GOLDBEES",
     "ULTRACEMCO",
@@ -12,20 +14,19 @@
     "ITC",
     "ADANIPORTS",
     "HINDALCO",
-    "BPCL",
     "ABB",
+    "BPCL",
     "HINDUNILVR",
+    "SUNPHARMA",
     "GRASIM",
     "IOC",
-    "SUNPHARMA",
     "CONCOR",
+    "CPSEETF",
     "COALINDIA",
     "ONGC",
     "TATASTEEL",
-    "POWERGRID",
-    "HCLTECH",
     "JSWSTEEL",
-    "TATAPOWER",
-    "TCS"
+    "POWERGRID",
+    "HCLTECH"
   ]
 }
