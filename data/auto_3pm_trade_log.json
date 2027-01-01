@@ -1,12 +1,10 @@
 {
-  "last_run_date": "2026-12-31",
-  "last_run_timestamp": "2026-12-31 22:54:34 IST",
+  "last_run_date": "2027-01-01",
+  "last_run_timestamp": "2027-01-01 23:07:54 IST",
   "trigger": "Manual_Force_Run",
-  "executed_count": 1,
+  "executed_count": 0,
   "skipped_duplicate_count": 20,
-  "executed_tickers": [
-    "RELIANCE"
-  ],
+  "executed_tickers": [],
   "skipped_tickers": [
     "GOLDBEES",
     "ULTRACEMCO",
@@ -26,7 +24,7 @@
     "ONGC",
     "TATASTEEL",
     "JSWSTEEL",
-    "POWERGRID",
-    "HCLTECH"
+    "HCLTECH",
+    "POWERGRID"
   ]
 }
